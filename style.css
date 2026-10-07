@@ -9,7 +9,7 @@
     padding: 8px 16 px;
     border-color: rgb(192, 255, 192);
     margin: 32px;
-    font-family: "montecarlo MS", "montecarlo";
+    font-family: "helvetica MS", "helvetica";
 
 }
 
@@ -19,8 +19,10 @@
 }
 
 body{
-    font-family: "open sans";
-    background-color: #a8b898;
+     font-family: "neue-haas-grotesk-text", sans-serif;
+font-weight: 500;
+font-style: normal;
+    background-color: #fffaf5;
 }
 
 a {
@@ -30,32 +32,52 @@ a {
 
 .graphicdesigner {
     font-size: 40px;
-    color: #FFF4E2;
+    color: #000000;
     text-align: center;
 }
 
+.header {
+    display:flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: flex-start;
+    gap: 400px;
+}
+
+.tabsdiv {
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: right;
+    gap: 0.5rem;
+    margin: 48px;
+}
+
 .tabs {
-    color: #FFF4E2;
-    font-size: 40px;
+    color: #000000;
+    font-size: 25px;
     text-align: left;
-    margin: 0px 0px 0px 150px
 }
 
 .tabs:hover {
-   color: #808e72
+   color: #883232;
 }
-
+.workbuttondiv {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
 .workbutton {
-    color: #a8b898;
-    background-color: #FFF4E2;
-    padding: px;
+    color: #ffcece;
+    background-color: #883232;
     font-size: 30px;
     width: 400px;
     height: 50px;
-    margin: 0px 0px 0px 150px
+    text-align: center;
 }
 .workbutton:hover {
-    background-color: #808e72;
+    background-color: #760000;
 }
 
 .cara {
@@ -63,54 +85,62 @@ a {
     font-weight: 400;
     font-style: normal;
     font-size: 80px;
-    color: #FFF4E2;
+    color: #000000;
     text-align: center;
-    margin: 0px
 }
 
 .me {
-    max-width: 50%;
+    max-width: 25%;
     max-height: auto;
-    margin: 0px 0px 0px 25%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.mediv {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .designingintentionally {
-    color: #FFF4E2;
+    color: #000000;
     font-size: 50px;
     text-align: center;
 }
 
 .quote {
-    color: #FFF4E2;
+    color: #000000;
     font-size: 20px;
     text-align: center; 
 }
 
 .title {
-    color:#FFF4E2;
-    font-size: 20px;
+    color:#000000;
+    font-size: 30px;
     text-align: left;
     font-weight: bold;
-    margin: 0px 0px 0px 150px;
+    /* margin: 0px 0px 0px 150px; */
 }
 
 .text {
-    color:#FFF4E2;
+    color:#000000;
     font-size: 20px;
     text-align: left;
-    margin: 0px 0px 0px 150px;
-    width: 90rem;
-}
-
-.footer{
-    color:#FFF4E2;
-    font-size: 16px;
-    text-align: center;
+    /* margin: 0px 0px 0px 150px; */
+    max-width: 50rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
 }
 
 .linkedin {
     max-width: 100px;
     margin: 0% 50% 0% 50%;
+     display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .carebear:hover {
@@ -178,4 +208,43 @@ class-name{
     max-width: 30%;
     max-height: auto;
     margin: 0px 0px 0px 25%;
+}
+
+.container{
+    display:flex;
+    flex-direction: column;
+    gap:0.75rem;
+    width: 100%;
+    margin: 0px 48px;
+}
+
+.child{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 50%;
+}
+@media screen and (min-width:320px) {
+.container{
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+}
+}
+.carafooter {
+    font-family: "rafaella", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 30px;
+    color: #000000;
+    text-align: center;
+}
+.footer{
+    color:#000000;
+    font-size: 16px;
+    text-align: center;
+}
+.footer:hover{
+     color: #883232;
+     cursor: pointer;
 }
