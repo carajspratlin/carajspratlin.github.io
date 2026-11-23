@@ -9,6 +9,24 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="https://use.typekit.net/nqe5bnv.css">
+         <link rel="stylesheet" href="./style.css">
+        <link rel="preconnect" 
+            href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=MonteCarlo&display=swap" rel="stylesheet">
+        <script src=“https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js”></script>
+        <script>
+            $(“document”).ready(
+                function() {
+                    $(“.hamburger”).click(() => {
+                        $(“.tabsdiv”).slideToggle();
+                    });
+                    $(“.closex”).click(() => {
+                        $(“.tabsdiv”).fadeOut()
+                    });
+                }
+            )
+        </script>
     </head>
     <body>
         <div class="tabsdiv">
@@ -37,7 +55,9 @@
                     Branding
                 </a>
             </p>
+            <div class=“closex”>&#x2715; </div>
         </div>
+        <div class=“hamburger”>&#9776;</div>
         <div>
             <p 
                 class="cara">
@@ -48,12 +68,6 @@
                 Graphic Designer
             </p>
         </div>
-
-        <link rel="stylesheet" href="./style.css">
-        <link rel="preconnect" 
-            href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=MonteCarlo&display=swap" rel="stylesheet">
         <br/>
         <div class="mediv">
             <img class="me" src="assets/me computa.jpg">
@@ -76,44 +90,39 @@
             — Richard Sapper
             </p>
         </div>
-    <br/>
-    <br/>
+    
         <div class="container">
             
             <div class="child">
             <p class="title">
             
-                What I Do!
+                About me
                
             </p>
             <p class="text">
-                I am in my second year in the graphic design Bachelor of Fine Arts Program at the University of Arkansas where I am studying branding, identity systems, typography, user interface/ experiences, interactive language, and design tools and concepts.
-                I also have strong skills in hand lettering, photography, and illustration. I am passionate about creating meaningful design that has intention behind it and expands on itself by creating feeling in my audience.
-                In my free time I love to learn, create, work with people and children, and spend time with my friends and family.
-                Thank you for spending some time looking at my work and getting to know me!
-            </p>
+                Hi!
+I’m Cara Spratlin — a graphic design student at the University of Arkansas who loves color, pattern, and creating visuals that feel both intentional and fun.
+
+            </br> </br> My design journey started with early freelance projects, photography, and a design internship at Lifted Logic, where I worked on real client content and learned how branding comes together behind the scenes.
+
+Now, as a Graphic Design major, I’m building on that foundation through coursework in typography, motion, digital design, and visual communication. </br></br>I love collaborating with others, organizing ideas, and bringing a concept to life through layout and color. Outside of class, I enjoy hand lettering, portrait photography, and working on personal design projects.
+
+</br></br>I’m especially inspired by bold color palettes, pattern work, and anything that combines structure with a little bit of play.
+
+I’m excited to keep growing as a designer and to take on projects that allow me to learn, experiment, and make meaningful work for the communities I’m part of.
+
+</br></br>Thank you for taking the time to look through my work!
             </div>
-            <div class="child"> 
-            <p class="title">
-                About My Work!
-            </p>
-            <p class="text">
-                I am in my second year in the graphic design Bachelor of Fine Arts Program at the University of Arkansas where I am studying branding, identity systems, typography, user interface/ experiences, interactive language, and design tools and concepts.
-                I also have strong skills in hand lettering, photography, and illustration. I am passionate about creating meaningful design that has intention behind it and expands on itself by creating feeling in my audience.
-                In my free time I love to learn, create, work with people and children, and spend time with my friends and family.
-                Thank you for spending some time looking at my work and getting to know me!
-            </p>
-            </div>
+  
         </div>
         <br/>
         <div>
             <p class="carafooter"> 
-                <div class="footer">
                 cara spratlin
             </p>
         </div>
         <br/>
-        <div>
+        <div class="footercontainer">
             <a href=" /about" class="footer">
                 <p>
                     about
@@ -134,27 +143,23 @@
                     branding
                 </p>
             </a>
-        </div>
-        <div>
             <a href="https://www.linkedin.com/in/cara-spratlin-b0168b227/"
-                target="_blank">
-         
-          <svg class="linkedin"  width="125" height="76" viewBox="0 0 125 76" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<rect width="125" height="76" fill="url(#pattern0_51_97)" style="mix-blend-mode:darken"/>
-<defs>
-<pattern id="pattern0_51_97" patternContentUnits="objectBoundingBox" width="1" height="1">
-<use xlink:href="#image0_51_97" transform="matrix(0.00675556 0 0 0.0111111 0.196 0)"/>
-</pattern>
-<image id="image0_51_97" width="90" height="90" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFoAAABaCAYAAAA4qEECAAAFlElEQVR4AeycS2hcVRjHk3kkYx6gBERUcCQxk6lmuggYLQrBRUWTjRvBCnUhPhbaQt2IGx8g4gOsRMXXQoivlbiICopdKTaL+EjCZDIZsK0tRHxgtSltOo/+TiYDSZi5M+dmvpO5957y/e+5c17f/X739My9595JqM3+M0LAgjaCua3NgragDREw5MaOaAvaEAFDbuyItqANETDkxo5oC9oQAUNu7IgOAmhDMbaEG9cjOh6PxxKJxOFkMjkzNDR0DpV8KhXbcWI9NDAw0On2rLkCnUqlro/FYjPt7e1HS6XSrTjvRn41Fdsosb4RiURmVOxuAtUGrUby2tralzhLoaDZXmKfdjOytUF3dnY+Bt0gQibsddvLyH50fU9jow06FAod0Ojfr1W1GWiDZk7e41d6GnHdolF3vao2aFr1oKCbNgM3oIMO2VX8FrQrbPqNLGh9Zq5aBBe0K1zuG5kC/TeH+BxXLHcUCoU9xWLxXvanyCugQJg4aIDOcoF/cyaTeX5paemH5eXlxWw2+zX7BynbD+VzyPcmChqQ/4bD4YmFhYU/qpEE9jHqPF6tzG95oqBZiHknnU6vOEED9ieUZ5CvTRr0sQboMahLjdRroKvWrSIN+r9GQmfkn22knpfriILm6qK/QTg3NVjPs9VEQUOl7ioXT2X6qHc38rVJgx5PJBL3OxBsp2wS9SJfmzToNubfKWAfHhsbi2wm2d/ff3UymfyMvAeQ700cNAQ7gH10ZWXlJNPER2gSTUej0RNcbjiNdpr6x7aClo3rWrp/ED2BxtEVKDBmEnRgoFYL1K+gLxLsCZRG6va/SLqrJg6aefgV9HItEf27qJp9U6uNyqfBW2izqZuj13l4fFt3d3cvi1g3IrWYdQ1plPwb+K44SINvkXETB51KpZ5hPePpWsrn869WixqYX9Rqo/KB9uKmdp+qmyOAHmFtZWZ2dvbSpjK1WyT/1OLi4hR19lP3TjJ/Q8ZMHLSBSJ4F3gGWXv9q1Bd1v+cEj1JfTS0k8uZ10J8D+QU3mHK53J+0uw+dR+LmWdBdXV1nmXcf2QkhTlKW9h8gcfMsaObh88y7/+yUEE9/XqOPPBI1z4JuFhWe/vzOF+tPzeqvVj++Ac1tfR9rJ+OkDw0ODt4Tj8evrBX09nyucL7bntfszy0E2l1oIyMjUeCq//5nADZNLx8yd38Vi8VOAf5hPtc12v1ct9IOK3ge9Orq6ksweAptfxu/F4DvcxL2UeZoPEA+6VihCYWeBs0UcR0MDqFapta7j9QqrOQXCoXTlX2p1NOgmSImABNFTjbmVLhR9v9GKpZ4GjRUhlE96xseHr7KqVJPT88Fp/JmlHkdtCPACiDmasf3mbkmV2sjoit8ngYNwIZAs67RyEOGUuXESKSeBs2NxvYrjaqMmMvrzeNV2zUz09OgmwlCui8LWprwRv8W9AYI6cSCLhMW31rQ4ojLDizoMgfxrQUtjrjswIIucxDfWtDiiMsOLOgyB/GtBS2OuOzAgi5zEN9a0OKIyw7EQc/Pz+d5blfzL4hFIpFc+VC2blmZe9upnSqjxV2orhWLxQVV30l0EkZiJg5a7Mg91rETaI+F0tqHa0EbOj8WtAVtiIAhN25GdCD+vkYd/upnHHWqbC3WBs1ll7G35Lceakt90magDZpr0o9bKuTdORhtBtqgC4WC+hXVr7sT3+57LZVKv4RCofd0j0QbdC6Xu9jR0aHeeQscbAUZTaTT6TVx0MrB3Nzc6Xw+r37VpN7kPE6en78gVWw/EuOT4XB4NJvNnmFf27RHdMWDGtmZTGYS3Y7UDyjbSf0oFds+YnvTzUiu8HINutKBVOq3fi1oQ2fUgragDREw5MaOaAvaEAFDbuyItqANETDkxo5oC9oQAUNu7Ig2BPoyAAAA///1WWLdAAAABklEQVQDABmfudNH4RopAAAAAElFTkSuQmCC"/>
-</defs>
-</svg>
-
-
-
+                target="_blank" class="footer">
+                <svg class="linkedin"  width="125" height="76" viewBox="0 0 125 76" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                <rect width="125" height="76" fill="url(#pattern0_51_97)" style="mix-blend-mode:darken"/>
+                <defs>
+                <pattern id="pattern0_51_97" patternContentUnits="objectBoundingBox" width="1" height="1">
+                <use xlink:href="#image0_51_97" transform="matrix(0.00675556 0 0 0.0111111 0.196 0)"/>
+                </pattern>
+                <image id="image0_51_97" width="90" height="90" preserveAspectRatio="none" xlink:href="data:image/png;base64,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"/>
+                </defs>
+                </svg>
             </a>
         </div>
+        
+        </div>
         <div>
-            <p class="quote">
+            <p class="copyright">
                 © cara spratlin 2026
             </p>
         </div>

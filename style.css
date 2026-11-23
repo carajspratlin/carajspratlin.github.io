@@ -1,3 +1,192 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: "neue-haas-grotesk-text", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    background-color: #fffaf5;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.closex {
+    font-size: 30px;
+    color: black;
+}
+    .closex:hover {
+        cursor: pointer;
+    }
+
+.hamburger {
+    color: black;
+    font-size: 30px;
+}
+    .hamburger:hover {
+        cursor: pointer;
+    }
+
+.cara {
+    font-family: "rafaella", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 60px;
+    color: #000000;
+    text-align: center;
+}
+
+.tabsdiv {
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: right;
+    gap: 0.5rem;
+    margin: 48px;
+}
+
+.tabs {
+    color: #000000;
+    font-size: 25px;
+    text-align: left;
+}
+
+.graphicdesigner {
+    font-size: 20px;
+    color: #000000;
+    text-align: center;
+}
+
+.mediv {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.me {
+    max-width: 50%;
+    max-height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.designingintentionally {
+    color: #000000;
+    font-size: 25px;
+    text-align: center;
+}
+
+.workbuttondiv {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.workbutton {
+    color: #ffcece;
+    background-color: #883232;
+    font-size: 30px;
+    width: 400px;
+    height: 50px;
+    text-align: center;
+}
+.workbutton:hover {
+    background-color: #760000;
+}
+
+.quote {
+    color: #000000;
+    font-size: 20px;
+    text-align: center;
+    padding: 3rem;
+}
+
+.container{
+    display:flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin: 4rem;
+}
+
+.child{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.title {
+    color:#000000;
+    font-size: 30px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.text {
+    color:#000000;
+    font-size: 20px;
+    text-align: left;
+    font-weight:200;
+}
+
+.carafooter {
+    font-family: "rafaella", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 30px;
+    color: #000000;
+    text-align: center;
+}
+
+.footercontainer {
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    gap:1rem;
+}
+.footer{
+    color:#000000;
+    font-size: 16px;
+    text-align: center;
+}
+.footer:hover{
+     color: #883232;
+     cursor: pointer;
+}
+
+.linkedin {
+    max-width: 100px;
+    align-items: center;
+}
+
+.copyright {
+    font-size: 16px;
+    text-align: center;
+    padding: 2rem;
+}
+
+.project-container {
+
+}
+    .project {
+
+    }
+        .project-title {
+
+        }
+        .project-image {
+
+        }
+        .project-text {
+            
+        }
+
+@media screen and (min-width:768px) {
 .carebear {
     color:rgb(255, 194, 231);
     background-color: rgb(255, 0, 195);
@@ -224,13 +413,7 @@ class-name{
     gap: 8px;
     width: 50%;
 }
-@media screen and (min-width:320px) {
-.container{
-    display: flex;
-    flex-direction: row;
-    gap: 1.5rem;
-}
-}
+
 .carafooter {
     font-family: "rafaella", sans-serif;
     font-weight: 400;
@@ -248,3 +431,5 @@ class-name{
      color: #883232;
      cursor: pointer;
 }
+}
+
