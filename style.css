@@ -80,6 +80,8 @@ a {
     color: #000000;
     font-size: 25px;
     text-align: center;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
 }
 
 .workbuttondiv {
@@ -112,12 +114,14 @@ a {
     flex-direction: column;
     gap: 2rem;
     margin: 4rem;
+    align-items: center;
 }
 
 .child{
     display: flex;
     flex-direction: column;
     gap: 1rem;
+    max-width: 800px
 }
 
 .title {
@@ -141,6 +145,7 @@ a {
     font-size: 30px;
     color: #000000;
     text-align: center;
+    margin-top: 5 rem;
 }
 
 .footercontainer {
@@ -168,6 +173,8 @@ a {
     font-size: 16px;
     text-align: center;
     padding: 2rem;
+    width:100%;
+    
 }
 
 .project-container {
@@ -188,7 +195,9 @@ a {
             text-align: center;
         }
         .project-image {
-            max-width: 100%;
+            max-width: 800px;
+            width: 100%;
+
         }
         .project-text {
         }
@@ -212,13 +221,30 @@ a {
             text-align: center;
         }
         .project-image {
-            max-width: 100%;
+            max-width: 800px;
+            width: 100%;
         }
         .project-text {
             max-width: 50%;
         }
+.menurow {
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
 
+.menurow img {
+    max-width:100%;
+}
 @media screen and (min-width:768px) {
+    .menurow { 
+        flex-direction: row;
+    }
+    .menurow img {
+        max-width: 30%;
+    }
 .carebear {
     color:rgb(255, 194, 231);
     background-color: rgb(255, 0, 195);
@@ -311,7 +337,7 @@ a {
 }
 
 .me {
-    max-width: 25%;
+    max-width: 350px;
     max-height: auto;
     display: flex;
     flex-direction: column;
@@ -329,6 +355,8 @@ a {
     color: #000000;
     font-size: 50px;
     text-align: center;
+     margin-top: 2rem;
+    margin-bottom: 2rem;
 }
 
 .quote {
@@ -358,7 +386,7 @@ a {
 
 .linkedin {
     max-width: 100px;
-    margin: 0% 50% 0% 50%;
+    margin: 0 auto;
      display: flex;
     flex-direction: column;
     align-items: center;
@@ -437,6 +465,7 @@ class-name{
     gap:0.75rem;
     width: 100%;
     margin: 0px 48px;
+    align-items: center;
 }
 
 .child{
@@ -444,6 +473,7 @@ class-name{
     flex-direction: column;
     gap: 8px;
     width: 50%;
+    margin: 0px 48px;
 }
 
 .carafooter {
@@ -453,6 +483,7 @@ class-name{
     font-size: 30px;
     color: #000000;
     text-align: center;
+    margin-top: 5 rem;
 }
 .footer{
     color:#000000;
